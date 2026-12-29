@@ -1,0 +1,13 @@
+backend/target/
+frontend/node_modules/
+frontend/dist/
+backend/src/main/resources/static/
+.env
+.env.*
+!.env.example
+*.log
+*.class
+*.pem
+*.key
+.vscode/
+.idea/

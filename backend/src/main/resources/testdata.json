@@ -1,0 +1,277 @@
+{
+  "hits": [
+    {
+      "id": "demo-1",
+      "headline": "Javautvecklare",
+      "application_deadline": "2027-12-31T23:59:59",
+      "experience_required": true,
+      "employer": {
+        "workplace": "Demokontor i Stockholm",
+        "name": "Demoarbetsgivare 1"
+      },
+      "occupation": {
+        "label": "Javautvecklare",
+        "code": "demo-1"
+      },
+      "description": {
+        "text": "Fiktiv exempelannons för Javautvecklare i Stockholm. Annonsen används endast för demonstration och tester."
+      },
+      "workplace_address": {
+        "city": "Stockholm",
+        "region": "Stockholm",
+        "municipality": "Stockholm",
+        "coordinates": [
+          18.0686,
+          59.3293
+        ]
+      },
+      "webpage_url": "https://example.com/jobs/demo-1"
+    },
+    {
+      "id": "demo-2",
+      "headline": "Frontendutvecklare",
+      "application_deadline": "2027-12-31T23:59:59",
+      "experience_required": false,
+      "employer": {
+        "workplace": "Demokontor i Uppsala",
+        "name": "Demoarbetsgivare 2"
+      },
+      "occupation": {
+        "label": "Frontendutvecklare",
+        "code": "demo-2"
+      },
+      "description": {
+        "text": "Fiktiv exempelannons för Frontendutvecklare i Uppsala. Annonsen används endast för demonstration och tester."
+      },
+      "workplace_address": {
+        "city": "Uppsala",
+        "region": "Uppsala",
+        "municipality": "Uppsala",
+        "coordinates": [
+          17.6389,
+          59.8586
+        ]
+      },
+      "webpage_url": "https://example.com/jobs/demo-2"
+    },
+    {
+      "id": "demo-3",
+      "headline": "Backendutvecklare",
+      "application_deadline": "2027-12-31T23:59:59",
+      "experience_required": true,
+      "employer": {
+        "workplace": "Demokontor i Göteborg",
+        "name": "Demoarbetsgivare 3"
+      },
+      "occupation": {
+        "label": "Backendutvecklare",
+        "code": "demo-3"
+      },
+      "description": {
+        "text": "Fiktiv exempelannons för Backendutvecklare i Göteborg. Annonsen används endast för demonstration och tester."
+      },
+      "workplace_address": {
+        "city": "Göteborg",
+        "region": "Västra Götaland",
+        "municipality": "Göteborg",
+        "coordinates": [
+          11.9746,
+          57.7089
+        ]
+      },
+      "webpage_url": "https://example.com/jobs/demo-3"
+    },
+    {
+      "id": "demo-4",
+      "headline": "Systemtestare",
+      "application_deadline": "2027-12-31T23:59:59",
+      "experience_required": false,
+      "employer": {
+        "workplace": "Demokontor i Malmö",
+        "name": "Demoarbetsgivare 4"
+      },
+      "occupation": {
+        "label": "Systemtestare",
+        "code": "demo-4"
+      },
+      "description": {
+        "text": "Fiktiv exempelannons för Systemtestare i Malmö. Annonsen används endast för demonstration och tester."
+      },
+      "workplace_address": {
+        "city": "Malmö",
+        "region": "Skåne",
+        "municipality": "Malmö",
+        "coordinates": [
+          13.0038,
+          55.605
+        ]
+      },
+      "webpage_url": "https://example.com/jobs/demo-4"
+    },
+    {
+      "id": "demo-5",
+      "headline": "Systemutvecklare",
+      "application_deadline": "2027-12-31T23:59:59",
+      "experience_required": true,
+      "employer": {
+        "workplace": "Demokontor i Linköping",
+        "name": "Demoarbetsgivare 5"
+      },
+      "occupation": {
+        "label": "Systemutvecklare",
+        "code": "demo-5"
+      },
+      "description": {
+        "text": "Fiktiv exempelannons för Systemutvecklare i Linköping. Annonsen används endast för demonstration och tester."
+      },
+      "workplace_address": {
+        "city": "Linköping",
+        "region": "Östergötland",
+        "municipality": "Linköping",
+        "coordinates": [
+          15.6214,
+          58.4109
+        ]
+      },
+      "webpage_url": "https://example.com/jobs/demo-5"
+    },
+    {
+      "id": "demo-6",
+      "headline": "Databasutvecklare",
+      "application_deadline": "2027-12-31T23:59:59",
+      "experience_required": false,
+      "employer": {
+        "workplace": "Demokontor i Stockholm",
+        "name": "Demoarbetsgivare 6"
+      },
+      "occupation": {
+        "label": "Databasutvecklare",
+        "code": "demo-6"
+      },
+      "description": {
+        "text": "Fiktiv exempelannons för Databasutvecklare i Stockholm. Annonsen används endast för demonstration och tester."
+      },
+      "workplace_address": {
+        "city": "Stockholm",
+        "region": "Stockholm",
+        "municipality": "Stockholm",
+        "coordinates": [
+          18.0686,
+          59.3293
+        ]
+      },
+      "webpage_url": "https://example.com/jobs/demo-6"
+    },
+    {
+      "id": "demo-7",
+      "headline": "UX-designer",
+      "application_deadline": "2027-12-31T23:59:59",
+      "experience_required": true,
+      "employer": {
+        "workplace": "Demokontor i Uppsala",
+        "name": "Demoarbetsgivare 7"
+      },
+      "occupation": {
+        "label": "UX-designer",
+        "code": "demo-7"
+      },
+      "description": {
+        "text": "Fiktiv exempelannons för UX-designer i Uppsala. Annonsen används endast för demonstration och tester."
+      },
+      "workplace_address": {
+        "city": "Uppsala",
+        "region": "Uppsala",
+        "municipality": "Uppsala",
+        "coordinates": [
+          17.6389,
+          59.8586
+        ]
+      },
+      "webpage_url": "https://example.com/jobs/demo-7"
+    },
+    {
+      "id": "demo-8",
+      "headline": "IT-supporttekniker",
+      "application_deadline": "2027-12-31T23:59:59",
+      "experience_required": false,
+      "employer": {
+        "workplace": "Demokontor i Göteborg",
+        "name": "Demoarbetsgivare 8"
+      },
+      "occupation": {
+        "label": "IT-supporttekniker",
+        "code": "demo-8"
+      },
+      "description": {
+        "text": "Fiktiv exempelannons för IT-supporttekniker i Göteborg. Annonsen används endast för demonstration och tester."
+      },
+      "workplace_address": {
+        "city": "Göteborg",
+        "region": "Västra Götaland",
+        "municipality": "Göteborg",
+        "coordinates": [
+          11.9746,
+          57.7089
+        ]
+      },
+      "webpage_url": "https://example.com/jobs/demo-8"
+    },
+    {
+      "id": "demo-9",
+      "headline": "DevOps-utvecklare",
+      "application_deadline": "2027-12-31T23:59:59",
+      "experience_required": true,
+      "employer": {
+        "workplace": "Demokontor i Malmö",
+        "name": "Demoarbetsgivare 9"
+      },
+      "occupation": {
+        "label": "DevOps-utvecklare",
+        "code": "demo-9"
+      },
+      "description": {
+        "text": "Fiktiv exempelannons för DevOps-utvecklare i Malmö. Annonsen används endast för demonstration och tester."
+      },
+      "workplace_address": {
+        "city": "Malmö",
+        "region": "Skåne",
+        "municipality": "Malmö",
+        "coordinates": [
+          13.0038,
+          55.605
+        ]
+      },
+      "webpage_url": "https://example.com/jobs/demo-9"
+    },
+    {
+      "id": "demo-10",
+      "headline": "Tillgänglighetstestare",
+      "application_deadline": "2027-12-31T23:59:59",
+      "experience_required": false,
+      "employer": {
+        "workplace": "Demokontor i Linköping",
+        "name": "Demoarbetsgivare 10"
+      },
+      "occupation": {
+        "label": "Tillgänglighetstestare",
+        "code": "demo-10"
+      },
+      "description": {
+        "text": "Fiktiv exempelannons för Tillgänglighetstestare i Linköping. Annonsen används endast för demonstration och tester."
+      },
+      "workplace_address": {
+        "city": "Linköping",
+        "region": "Östergötland",
+        "municipality": "Linköping",
+        "coordinates": [
+          15.6214,
+          58.4109
+        ]
+      },
+      "webpage_url": "https://example.com/jobs/demo-10"
+    }
+  ],
+  "total": {
+    "value": 10
+  }
+}
